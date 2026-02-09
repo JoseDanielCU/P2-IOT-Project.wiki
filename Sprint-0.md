@@ -88,11 +88,10 @@ This section describes how each user type interacts with the system.
 ## 2. Needs assessment
 ### 2.1 Requirements Elicitation Process
 | Session #1 - 04/02/2026 |
-|------|----------------------|------|
-| Format: Microsoft Teams meeting (remote call)  |
-| 
-<img width="1382" height="992" alt="image" src="https://github.com/user-attachments/assets/acec9b39-4a8f-4bd9-9fd8-a0de2faa5bf1" />
- |
-| Topic: Requirements gathering and project clarification  |
-| Participants: Jose Daniel Castañeda, Martin Caballero, Juan Jose Vargas, Arturo Arias, Samuel Gutierrez|
+|---|
+| **Format:** Microsoft Teams meeting (remote call) |
+| **Topic:** Requirements gathering and project clarification |
+| **Participants:** Jose Daniel Castañeda, Martin Caballero, Juan Jose Vargas, Arturo Arias, Samuel Gutierrez |
+| **Evidence (Screenshot):** <br><img width="1382" height="992" alt="Session #1 Screenshot" src="https://github.com/user-attachments/assets/acec9b39-4a8f-4bd9-9fd8-a0de2faa5bf1" /> |
+| **Evidence (Recording):** *(Attach the recording link or file here)* |
 ## 3. User Story Mapping and Product Backlog
