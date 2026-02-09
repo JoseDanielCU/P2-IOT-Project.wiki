@@ -87,7 +87,7 @@ This section describes how each user type interacts with the system.
 | Smart Meter | A device that measures energy consumption and/or production automatically |
 ## 2. Needs assessment
 ### 2.1 Requirements Elicitation Process
-| Session #1 - 04/02/2026 |
+| <div align="center"><b>Session #1 - 04/02/2026</b></div> |
 |---|
 | **Format:** Microsoft Teams meeting (remote call) |
 | **Topic:** Requirements gathering and project clarification |
