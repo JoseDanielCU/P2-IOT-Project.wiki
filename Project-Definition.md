@@ -67,4 +67,4 @@ This section describes how each user type interacts with the system.
 4. Admin can generate reports and monitor anomalies.
 
 ### Interaction Diagram
-<img width="3752" height="2645" alt="Diagrama de Flujo" src="https://github.com/user-attachments/assets/661a3b25-6946-48f9-8470-8a4a2a031b72" />
+<img width="1920" height="1080" alt="Diagrama de Flujo" src="https://github.com/user-attachments/assets/661a3b25-6946-48f9-8470-8a4a2a031b72" />
