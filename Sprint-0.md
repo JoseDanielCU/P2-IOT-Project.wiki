@@ -95,4 +95,58 @@ This section describes how each user type interacts with the system.
 | **Evidence (Screenshot):** <br><img width="1382" height="992" alt="Session #1 Screenshot" src="https://github.com/user-attachments/assets/acec9b39-4a8f-4bd9-9fd8-a0de2faa5bf1" /> |
 | **Evidence (Recording):** *[(Link)](https://teams.microsoft.com/l/meetingrecap?driveId=b%21vD7cAUzT0UOPgkN1wJX9NWXmeCcBuvpClqMfLzKJ1uHrwncSWhxNR4ym-yveT4uP&driveItemId=015OWMMFL2TFBLRRB4QRGYZS7FGBKCOLA7&sitePath=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fsgutierr28_eafit_edu_co%2FIQB6mUK4xDyETYzL5TBUJywfAcQxWnaYyQUVwj4NxwDDb5c&fileUrl=https%3A%2F%2Feafit-my.sharepoint.com%2F%3Av%3A%2Fg%2Fpersonal%2Fsgutierr28_eafit_edu_co%2FIQB6mUK4xDyETYzL5TBUJywfAcQxWnaYyQUVwj4NxwDDb5c&threadId=19%3A09c730c8db264fcf9c06ee682aa2e61b%40thread.v2&callId=a1e2932d-1eb3-4491-9803-0aecfe87d344&threadType=GroupChat&meetingType=Unknown&subType=RecapSharingLink_RecapChiclet)* |
 
+## Competitor Analysis
+
+For this section, at least three applications with functionalities similar to those planned for this project were identified. Each application is analyzed in terms of provider, cost, key features, and how our proposed solution differs.
+
+---
+
+### 1. Home Assistant Energy Dashboard
+- **Company / Organization:** Nabu Casa / Open Source
+- **Cost:** Free (open source)  
+- **Description:**  
+  The Home Assistant platform provides an Energy Dashboard for monitoring energy production and consumption in real time. It allows connection with smart meters and solar inverters, visualizing power flow, and tracking energy statistics.
+- **Similar Functionalities:**  
+  - Real-time monitoring of energy usage
+  - Dashboard visualizations
+  - Integration with external energy-producing devices
+- **Key Differences to Our Solution:**  
+  - Focused on home automation data integration rather than energy trading between users
+  - Does not include a marketplace for buying or selling surplus energy within a community
+  - Does not implement forecasting models as part of the core system
+### 2. Tesla Powerwall App
+- **Company / Organization:** Tesla, Inc.
+- **Cost:** Free app, requires Tesla hardware  
+- **Description:**  
+  The Tesla Powerwall application allows users with Tesla Powerwall systems to monitor stored energy, solar production, and consumption. It provides insights into energy usage, storage levels, and capacity.
+- **Similar Functionalities:**  
+  - Visualization of energy production and storage
+  - Real-time and historical energy usage statistics
+- **Key Differences to Our Solution:**  
+  - Designed specifically for Tesla hardware ecosystems (Powerwall, Solar Panels)
+  - More focused on storage and personal energy management, not community trading
+  - No integrated forecasting features for future consumption or production
+### 3. Sonnen Community / sonnenApp
+- **Company / Organization:** sonnen GmbH
+- **Cost:** App is free; participation in sonnenCommunity may require hardware investment  
+- **Description:**  
+  The sonnenApp offers monitoring of energy data for users of sonnen storage systems. In some markets, sonnen provides a “sonnenCommunity” where users can share generated solar energy among participants.
+- **Similar Functionalities:**  
+  - Community-oriented energy sharing
+  - Monitoring production and consumption
+  - Visual dashboards with statistics
+- **Key Differences to Our Solution:**  
+  - Depends on sonnen hardware and specific market programs
+  - Trading mechanisms are proprietary and not user-configurable
+  - Forecasting functionality is limited or not integrated
+## Conclusion
+
+The competitor analysis shows that while there are existing solutions with overlapping features, none fully integrate:
+
+- Real-time energy monitoring
+- Community-level energy trading
+- Forecasting based on collected data
+
+The proposed platform aims to fill this gap with a unified approach that supports both individual households and community-wide decision making without dependency on specific hardware ecosystems.
+
 ## 3. User Story Mapping and Product Backlog
