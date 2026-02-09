@@ -110,7 +110,7 @@ For this section, at least three applications with functionalities similar to th
   - Real-time monitoring of energy usage
   - Dashboard visualizations
   - Integration with external energy-producing devices
-- **Key Differences to Our Solution:**  
+- **Differences :**  
   - Focused on home automation data integration rather than energy trading between users
   - Does not include a marketplace for buying or selling surplus energy within a community
   - Does not implement forecasting models as part of the core system
@@ -122,7 +122,7 @@ For this section, at least three applications with functionalities similar to th
 - **Similar Functionalities:**  
   - Visualization of energy production and storage
   - Real-time and historical energy usage statistics
-- **Key Differences to Our Solution:**  
+- **Differences:**  
   - Designed specifically for Tesla hardware ecosystems (Powerwall, Solar Panels)
   - More focused on storage and personal energy management, not community trading
   - No integrated forecasting features for future consumption or production
@@ -135,7 +135,7 @@ For this section, at least three applications with functionalities similar to th
   - Community-oriented energy sharing
   - Monitoring production and consumption
   - Visual dashboards with statistics
-- **Key Differences to Our Solution:**  
+- **Differences:**  
   - Depends on sonnen hardware and specific market programs
   - Trading mechanisms are proprietary and not user-configurable
   - Forecasting functionality is limited or not integrated
