@@ -98,6 +98,15 @@ This section describes how each user type interacts with the system.
 ## Competitor Analysis
 
 For this section, at least three applications with functionalities similar to those planned for this project were identified. Each application is analyzed in terms of provider, cost, key features, and how our proposed solution differs.
+## 2.2 Background Exploration and Similar Applications
+
+The following table presents applications with functionalities related to energy monitoring, energy management, and community-level energy usage. These references help identify existing solutions and highlight the differentiating factor of our proposed platform.
+
+| Application / Platform | Company / Provider | Cost | Description | Difference vs Our Solution | Official Link |
+|---|---|---|---|---|---|
+| Home Assistant Energy Dashboard | Nabu Casa / Open Source Community | Free (Open Source). Optional subscription for cloud features (Nabu Casa). | Home Assistant provides an Energy Dashboard that allows users to monitor energy consumption and production in real time through integrations with smart meters, solar inverters, and home energy devices. It includes historical charts and energy flow visualization. | It focuses on home automation and energy monitoring through device integrations. Our solution focuses on energy trading between households in a community and includes forecasting as a core feature. | [Website](https://www.home-assistant.io/) |
+| Tesla Powerwall App | Tesla, Inc. | Free app, requires Tesla Powerwall / Tesla Solar hardware. | The Tesla Powerwall app allows users to monitor solar production, household consumption, and stored energy. It provides real-time and historical energy insights, and helps users manage battery usage. | It is designed for a proprietary Tesla hardware ecosystem and focuses on individual home storage. Our solution is hardware-independent and designed for trading energy between households plus forecasting. | [Website](https://www.tesla.com/powerwall) |
+| Sonnen Community / sonnenApp | sonnen GmbH | App is free; participation requires sonnen products and service subscription (varies by country). | sonnenApp provides energy monitoring for users with sonnen batteries and solar systems. The sonnenCommunity program allows members to share solar energy within a network of participants depending on market availability. | It is tied to sonnen hardware and specific market programs. Our solution is a software-based community platform designed for local trading, real-time dashboards, and forecasting without dependency on a specific manufacturer. | [Website](https://sonnen.de/) |
 
 ## 3. User Story Mapping and Product Backlog
 ### 3.1 User Story Mapping
