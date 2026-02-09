@@ -99,44 +99,9 @@ This section describes how each user type interacts with the system.
 
 For this section, at least three applications with functionalities similar to those planned for this project were identified. Each application is analyzed in terms of provider, cost, key features, and how our proposed solution differs.
 
----
-
-### 1. Home Assistant Energy Dashboard
-- **Company / Organization:** Nabu Casa / Open Source
-- **Cost:** Free (open source)  
-- **Description:**  
-  The Home Assistant platform provides an Energy Dashboard for monitoring energy production and consumption in real time. It allows connection with smart meters and solar inverters, visualizing power flow, and tracking energy statistics.
-- **Similar Functionalities:**  
-  - Real-time monitoring of energy usage
-  - Dashboard visualizations
-  - Integration with external energy-producing devices
-- **Differences :**  
-  - Focused on home automation data integration rather than energy trading between users
-  - Does not include a marketplace for buying or selling surplus energy within a community
-  - Does not implement forecasting models as part of the core system
-### 2. Tesla Powerwall App
-- **Company / Organization:** Tesla, Inc.
-- **Cost:** Free app, requires Tesla hardware  
-- **Description:**  
-  The Tesla Powerwall application allows users with Tesla Powerwall systems to monitor stored energy, solar production, and consumption. It provides insights into energy usage, storage levels, and capacity.
-- **Similar Functionalities:**  
-  - Visualization of energy production and storage
-  - Real-time and historical energy usage statistics
-- **Differences:**  
-  - Designed specifically for Tesla hardware ecosystems (Powerwall, Solar Panels)
-  - More focused on storage and personal energy management, not community trading
-  - No integrated forecasting features for future consumption or production
-### 3. Sonnen Community / sonnenApp
-- **Company / Organization:** sonnen GmbH
-- **Cost:** App is free; participation in sonnenCommunity may require hardware investment  
-- **Description:**  
-  The sonnenApp offers monitoring of energy data for users of sonnen storage systems. In some markets, sonnen provides a “sonnenCommunity” where users can share generated solar energy among participants.
-- **Similar Functionalities:**  
-  - Community-oriented energy sharing
-  - Monitoring production and consumption
-  - Visual dashboards with statistics
-- **Differences:**  
-  - Depends on sonnen hardware and specific market programs
-  - Trading mechanisms are proprietary and not user-configurable
-  - Forecasting functionality is limited or not integrated
 ## 3. User Story Mapping and Product Backlog
+### 3.1 User Story Mapping
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/aa1fb93b-0af1-4a0e-8628-772149c7612e" />
+Link: https://miro.com/welcomeonboard/MmN6dkVwVml6ek9YTVpZVUJRN0hNVmRId1JiQ2VsMU8wclU4V3czVklMMzREd2N6MWQ5bUxEQStXcC9OM1RKb0lHcVB0VjFoQ3IxcUkwbnN5SVJPR1hCNTFtOVVpTDBqVThvU3dtVlRkUUdEYWxqK2NCR2dKeFNsaWR3RmRvajFQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=723056953366
+### 3.2 Backlog
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/bd88e2ae-33b0-4c42-b39f-be9ae66a0dce" />
