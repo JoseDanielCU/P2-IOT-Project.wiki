@@ -82,13 +82,4 @@ This section describes how each user type interacts with the system.
 | Forecasting | The process of predicting future energy production or consumption based on historical data. |
 | Real-time Data | Information updated continuously or at frequent intervals. |
 | Trading | Buying and selling energy between households within the community. |
-| Smart Meter | <html>
-<body>
-<!--StartFragment-->
-A device that measures energy consumption and/or production automatically.
---
-
-
-<!--EndFragment-->
-</body>
-</html> |
+| Smart Meter | A device that measures energy consumption and/or production automatically |
