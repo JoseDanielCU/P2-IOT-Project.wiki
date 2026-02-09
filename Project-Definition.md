@@ -1,5 +1,5 @@
 ### Problem Description and Software Solution
-Energy communities are collaborative systems where households can produce, consume, and exchange energy locally, typically using renewable sources such as solar panels. In these communities, some households generate more energy than they need (surplus), while others do not generate enough to cover their consumption (deficit).
+Energy communities are collaborative systems where Communitiescan produce, consume, and exchange energy locally, typically using renewable sources such as solar panels. In these communities, some generate more energy than they need (surplus), while others do not generate enough to cover their consumption (deficit).
 
 The main challenge is managing these imbalances efficiently, since renewable energy production is variable and demand can change significantly throughout the day. Without a centralized digital platform, the community lacks real-time visibility, structured energy trading, and forecasting tools to support decision-making.
 
@@ -14,7 +14,7 @@ This project proposes a web-based platform (ported from an existing mobile appli
 |------|----------------------|------|
 | Jose Daniel Castañeda Urdinola | [jdcastaneu@eafit.edu.co] | N/A |
 | Martin Caballero Laverde | [mcaballerl@eafit.edu.co] | N/A |
-| Juan Jose Vargas| [email@eafit.edu.co] | N/A |
+| Juan Jose Vargas| [jjvargasl@eafit.edu.co] | N/A |
 | Arturo Arias Murgueytio | [afmurgueya@eafit.edu.co] | N/A |
 | Samuel Gutierrez Jaramillo | [sgutierr28@eafit.edu.co] | N/A  |
 
@@ -22,14 +22,14 @@ This project proposes a web-based platform (ported from an existing mobile appli
 #### Target Audience
 The system is designed to be used by the following types of users:
 
-- **ProducerS**  
-  Households that generate more energy than they consume. Their main goal is to sell surplus energy to the community.
+- **Producers**  
+  Communities that generate more energy than they consume. Their main goal is to sell surplus energy to the community.
 
-- **ConsumerS**  
-  Households that generate less energy than they consume. Their main goal is to purchase energy from the community to cover their deficit.
+- **Consumers**  
+  Communities that generate less energy than they consume. Their main goal is to purchase energy from the community to cover their deficit.
 
 - **Mixed**  
-  Households that sometimes produce surplus and sometimes experience deficit depending on time and conditions.
+  Communities that sometimes produce surplus and sometimes experience deficit depending on time and conditions.
 
 - **Community administrators (optional)**  
   Users responsible for monitoring community metrics, managing the system, and ensuring correct operation of the platform.
@@ -41,3 +41,29 @@ The platform is expected to interact with:
 - **Forecasting and analytics services** to generate predictions.
 - **Optional IoT or smart meter sources** (simulated in this project if real devices are not available).
 
+### Interaction Process (User Flows)
+This section describes how each user type interacts with the system.
+
+#### Producer Flow
+1. User logs into the platform.
+2. User views current production, consumption, and surplus.
+3. The system calculates available surplus energy.
+4. The user publishes surplus energy for sale (manual or automatic).
+5. The system matches surplus with community demand.
+6. The user can view trading history and earnings.
+
+#### Consumer Flow
+1. User logs into the platform.
+2. User views current consumption, production, and deficit.
+3. The system calculates required energy.
+4. The user requests to purchase energy from the community.
+5. The system matches demand with available surplus.
+6. The user can view trading history and expenses.
+
+#### Community Administrator Flow 
+1. Admin logs into the platform.
+2. Admin views community-level dashboards.
+3. Admin monitors total surplus/deficit and overall performance.
+4. Admin can generate reports and monitor anomalies.
+
+### Interaction Diagram
