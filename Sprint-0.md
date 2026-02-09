@@ -139,14 +139,4 @@ For this section, at least three applications with functionalities similar to th
   - Depends on sonnen hardware and specific market programs
   - Trading mechanisms are proprietary and not user-configurable
   - Forecasting functionality is limited or not integrated
-## Conclusion
-
-The competitor analysis shows that while there are existing solutions with overlapping features, none fully integrate:
-
-- Real-time energy monitoring
-- Community-level energy trading
-- Forecasting based on collected data
-
-The proposed platform aims to fill this gap with a unified approach that supports both individual households and community-wide decision making without dependency on specific hardware ecosystems.
-
 ## 3. User Story Mapping and Product Backlog
