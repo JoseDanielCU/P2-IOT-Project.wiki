@@ -1,3 +1,5 @@
+# Product Definition
+## 1.Project Overview
 ### Problem Description and Software Solution
 Energy communities are collaborative systems where Communitiescan produce, consume, and exchange energy locally, typically using renewable sources such as solar panels. In these communities, some generate more energy than they need (surplus), while others do not generate enough to cover their consumption (deficit).
 
@@ -83,3 +85,5 @@ This section describes how each user type interacts with the system.
 | Real-time Data | Information updated continuously or at frequent intervals. |
 | Trading | Buying and selling energy between households within the community. |
 | Smart Meter | A device that measures energy consumption and/or production automatically |
+## 2.Needs assessment
+## User Story Mapping and Product Backlog
