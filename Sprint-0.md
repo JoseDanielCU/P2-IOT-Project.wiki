@@ -102,7 +102,8 @@ For this section, at least three applications with functionalities similar to th
 ## 3. User Story Mapping and Product Backlog
 ### 3.1 User Story Mapping
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/aa1fb93b-0af1-4a0e-8628-772149c7612e" />
-Link: [(Link)](https://miro.com/welcomeonboard/MmN6dkVwVml6ek9YTVpZVUJRN0hNVmRId1JiQ2VsMU8wclU4V3czVklMMzREd2N6MWQ5bUxEQStXcC9OM1RKb0lHcVB0VjFoQ3IxcUkwbnN5SVJPR1hCNTFtOVVpTDBqVThvU3dtVlRkUUdEYWxqK2NCR2dKeFNsaWR3RmRvajFQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=723056953366)*
+[(Link)](https://miro.com/welcomeonboard/MmN6dkVwVml6ek9YTVpZVUJRN0hNVmRId1JiQ2VsMU8wclU4V3czVklMMzREd2N6MWQ5bUxEQStXcC9OM1RKb0lHcVB0VjFoQ3IxcUkwbnN5SVJPR1hCNTFtOVVpTDBqVThvU3dtVlRkUUdEYWxqK2NCR2dKeFNsaWR3RmRvajFQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=723056953366)
+
 
 ### 3.2 Backlog
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/bd88e2ae-33b0-4c42-b39f-be9ae66a0dce" />
