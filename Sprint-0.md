@@ -122,6 +122,29 @@ The following table presents applications with functionalities related to energy
 <br>
 
 ## 4. Architecture Design
+### 4.1 Scope
+
+The project consists of the development of a web-based platform for energy communities, aimed at facilitating the management, monitoring, and optimization of energy consumption and production among participating households. The platform will enable users to interact within a community energy ecosystem, promoting the efficient use of renewable energy sources and the exchange of energy surpluses.
+
+The main objective of the project is to provide an intuitive, centralized, and data-driven tool that allows households to make informed decisions regarding their energy consumption, production, and energy buying and selling activities.
+
+The functional scope of the platform will include:
+
+1. Energy consumption and production visualization
+
+Users will be able to access real-time and historical data on their household energy consumption and production. The platform will present interactive charts, trends, and comparative visualizations to support energy behavior analysis, identify usage patterns, and detect energy surpluses or deficits within the community.
+
+2. Predictive models
+
+The platform will integrate predictive models based on data analysis and machine learning techniques to estimate future energy consumption and production for each household. These predictions will rely on historical data and relevant external variables, such as weather conditions, enabling the anticipation of surplus or deficit scenarios and improving community energy planning.
+
+3. Community energy market
+
+The system will incorporate a community energy market module that allows households to buy and sell energy surpluses within the community. Users will be able to view available energy, publish sell offers or purchase requests, and access up-to-date information on the community energy balance. This module will support a more efficient distribution of energy, reducing losses and optimizing the use of renewable resources.
+
+4. Community management and monitoring
+
+The platform will include a community dashboard that consolidates energy information from all participating households. This dashboard will display key indicators such as average consumption, total production, overall surplus and deficit, energy available for trading, and short-term predictions (24 hours, 7 days), supporting decision-making at the community level.
 
 ## 5. Prototypes
 [Prototype Link]
