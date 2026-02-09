@@ -111,6 +111,7 @@ For this section, at least three applications with functionalities similar to th
 ### 3.2 Backlog
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/bd88e2ae-33b0-4c42-b39f-be9ae66a0dce" />
 <br>
+
 ## 4. Architecture Design
 
 ## 5. Prototypes
