@@ -147,6 +147,22 @@ The system will incorporate a community energy market module that allows househo
 
 The platform will include a community dashboard that consolidates energy information from all participating households. This dashboard will display key indicators such as average consumption, total production, overall surplus and deficit, energy available for trading, and short-term predictions (24 hours, 7 days), supporting decision-making at the community level.
 
+### System's dimensions and non functional requirements
+
+The system shall be designed to provide an easy and intuitive user experience, allowing proper use across different devices and screen sizes. The interface will prioritize clarity in menus and the correct visualization of charts and indicators.
+
+In terms of performance, the platform shall respond efficiently, ensuring fast results and smooth navigation across the different sections of the system, even when multiple users are connected simultaneously.
+
+The system shall be scalable, allowing it to support multiple energy communities and an increasing number of connected users without requiring significant architectural changes.
+
+Regarding availability, the system is expected to maintain high service availability, ideally close to 99.9%, ensuring continuous access to core functionalities.
+
+In terms of security, authentication and access control mechanisms will be implemented, along with measures to ensure user data privacy, including the encryption of sensitive information.
+
+The platform shall present high compatibility, ensuring correct operation across different browsers and devices.
+
+Additionally, the system shall ensure data integrity, preventing data loss or inconsistencies in stored information. Finally, a high level of reliability is expected, ensuring that calculations, processes, and displayed results are accurate and correctly presented to support decision-making.
+
 ## 5. Prototypes
 [Prototype Link]
 (link)
