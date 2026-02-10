@@ -20,6 +20,7 @@ In addition, the system includes a forecasting module that predicts future energ
 ### Predicción y Datos
 - Python
 - Pandas/ Numpy
+- AI Agent
 ### Despliegue
 - Docker
 
