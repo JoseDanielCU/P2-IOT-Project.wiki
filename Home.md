@@ -3,7 +3,7 @@ This project consists of porting an existing mobile application into a web appli
 
 In addition, the system includes a forecasting module that predicts future energy consumption and production using collected data. These predictions support decision-making and improve energy distribution between households with energy surplus and households with energy deficit.
 
-## Tecnologias
+## Tecnologies
 
 ### Frontend
 - React/next.js
