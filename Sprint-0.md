@@ -163,6 +163,9 @@ The platform shall present high compatibility, ensuring correct operation across
 
 Additionally, the system shall ensure data integrity, preventing data loss or inconsistencies in stored information. Finally, a high level of reliability is expected, ensuring that calculations, processes, and displayed results are accurate and correctly presented to support decision-making.
 
+<img width="812" height="656" alt="image" src="https://github.com/user-attachments/assets/60ab1222-abd1-416b-8a81-66503aa840d0" />
+
+
 ## 5. Prototypes
 [Prototype Link]
 (link)
