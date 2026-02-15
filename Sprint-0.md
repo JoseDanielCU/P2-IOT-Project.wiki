@@ -167,6 +167,9 @@ Additionally, the system shall ensure data integrity, preventing data loss or in
 
 
 ## 5. Prototypes
+<img width="1177" height="865" alt="image" src="https://github.com/user-attachments/assets/f39d6582-dac2-48c6-91d8-f987c439d5e7" />
+<img width="1162" height="877" alt="Marketplace" src="https://github.com/user-attachments/assets/5b52d356-f375-43fd-99ef-0e918fd68226" />
+
 [Prototype Link]
 (link)
 
