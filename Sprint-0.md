@@ -169,3 +169,7 @@ Additionally, the system shall ensure data integrity, preventing data loss or in
 ## 5. Prototypes
 [Prototype Link]
 (link)
+
+## 6. Presentation Link
+
+[Presentation Link] (https://www.canva.com/design/DAHA3daVR14/gwfe8A0-j-awQJpR8fuXrA/edit?utm_content=DAHA3daVR14&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
