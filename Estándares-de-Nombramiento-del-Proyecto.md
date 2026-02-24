@@ -1,4 +1,4 @@
-## 🧩 Introducción
+## Introducción
 
 Con el fin de garantizar la legibilidad, mantenibilidad y consistencia del código a lo largo del proyecto, se han definido estándares de nombramiento basados en las mejores prácticas de la industria para cada una de las tecnologías utilizadas.
 
