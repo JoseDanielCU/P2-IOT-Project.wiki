@@ -6,11 +6,11 @@ Dado que el proyecto utiliza múltiples lenguajes (JavaScript y Python), se adop
 
 ---
 
-## 🟢 Estándares para Frontend (React / Next.js)
+## Estándares para Frontend (React / Next.js)
 
 Se siguen las convenciones recomendadas por la comunidad de JavaScript y React.
 
-### 🔹 Variables y funciones
+### Variables y funciones
 
 Se utiliza **camelCase**, donde la primera palabra va en minúscula y las siguientes comienzan con mayúscula.
 
@@ -26,7 +26,7 @@ function calculateTotal() {
 
 ---
 
-### 🔹 Componentes de React
+### Componentes de React
 
 Se utiliza **PascalCase**, donde cada palabra inicia con mayúscula.
 
@@ -40,7 +40,7 @@ function OrderCard() {
 
 ---
 
-### 🔹 Archivos de componentes
+### Archivos de componentes
 
 Los archivos deben tener el mismo nombre del componente en **PascalCase**.
 
@@ -53,7 +53,7 @@ UserProfile.jsx
 
 ---
 
-### 🔹 Constantes globales
+### Constantes globales
 
 Se utiliza **UPPER_CASE** con guiones bajos para constantes.
 
@@ -65,11 +65,11 @@ const API_URL = "https://api.example.com";
 
 ---
 
-## 🔵 Estándares para Backend y Procesamiento de Datos (Python / FastAPI)
+## Estándares para Backend y Procesamiento de Datos (Python / FastAPI)
 
 Se adopta el estándar oficial de Python: **PEP 8**.
 
-### 🔹 Variables y funciones
+### Variables y funciones
 
 Se utiliza **snake_case**, donde las palabras se separan con guiones bajos.
 
@@ -84,7 +84,7 @@ def calculate_total():
 
 ---
 
-### 🔹 Clases
+### Clases
 
 Se utiliza **PascalCase**.
 
@@ -97,7 +97,7 @@ class OrderService:
 
 ---
 
-### 🔹 Archivos
+### Archivos
 
 Se utiliza **snake_case** para nombres de archivos.
 
@@ -110,11 +110,11 @@ user_controller.py
 
 ---
 
-## 🟣 Base de Datos (PostgreSQL)
+## Base de Datos (PostgreSQL)
 
 Se siguen buenas prácticas de nombramiento para bases de datos relacionales.
 
-### 🔹 Tablas
+### Tablas
 
 Se utiliza **snake_case** y nombres en plural.
 
@@ -128,7 +128,7 @@ order_items
 
 ---
 
-### 🔹 Columnas
+### Columnas
 
 Se utiliza **snake_case**.
 
@@ -139,17 +139,6 @@ user_id
 created_at
 total_price
 ~~~
-
----
-
-## ⚙️ Consistencia del Proyecto
-
-La adopción de estos estándares permite:
-
-- Mejorar la legibilidad del código  
-- Facilitar el trabajo en equipo  
-- Reducir errores de interpretación  
-- Mantener coherencia entre los diferentes módulos del sistema  
 
 ---
 
