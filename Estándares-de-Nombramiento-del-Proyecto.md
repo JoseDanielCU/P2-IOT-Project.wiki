@@ -1,20 +1,20 @@
-## Introducción
+## Introduction
 
-Con el fin de garantizar la legibilidad, mantenibilidad y consistencia del código a lo largo del proyecto, se han definido estándares de nombramiento basados en las mejores prácticas de la industria para cada una de las tecnologías utilizadas.
+In order to ensure readability, maintainability, and consistency of the code throughout the project, naming standards have been defined based on industry best practices for each of the technologies used.
 
-Dado que el proyecto utiliza múltiples lenguajes (JavaScript y Python), se adoptan convenciones específicas para cada uno.
+Since the project uses multiple languages (JavaScript and Python), specific conventions are adopted for each one.
 
 ---
 
-## Estándares para Frontend (React / Next.js)
+## Standards for Frontend (React / Next.js)
 
-Se siguen las convenciones recomendadas por la comunidad de JavaScript y React.
+The conventions recommended by the JavaScript and React community are followed.
 
-### Variables y funciones
+### Variables and functions
 
-Se utiliza **camelCase**, donde la primera palabra va en minúscula y las siguientes comienzan con mayúscula.
+**camelCase** is used, where the first word is lowercase and the following words start with uppercase letters.
 
-Ejemplo:
+Example:
 
 ~~~javascript
 const totalPrice = 100;
@@ -26,11 +26,11 @@ function calculateTotal() {
 
 ---
 
-### Componentes de React
+### React Components
 
-Se utiliza **PascalCase**, donde cada palabra inicia con mayúscula.
+**PascalCase** is used, where each word starts with an uppercase letter.
 
-Ejemplo:
+Example:
 
 ~~~javascript
 function OrderCard() {
@@ -40,11 +40,11 @@ function OrderCard() {
 
 ---
 
-### Archivos de componentes
+### Component files
 
-Los archivos deben tener el mismo nombre del componente en **PascalCase**.
+Files must have the same name as the component in **PascalCase**.
 
-Ejemplo:
+Example:
 
 ~~~
 OrderCard.jsx
@@ -53,11 +53,11 @@ UserProfile.jsx
 
 ---
 
-### Constantes globales
+### Global constants
 
-Se utiliza **UPPER_CASE** con guiones bajos para constantes.
+**UPPER_CASE** with underscores is used for constants.
 
-Ejemplo:
+Example:
 
 ~~~javascript
 const API_URL = "https://api.example.com";
@@ -65,15 +65,15 @@ const API_URL = "https://api.example.com";
 
 ---
 
-## Estándares para Backend y Procesamiento de Datos (Python / FastAPI)
+## Standards for Backend and Data Processing (Python / FastAPI)
 
-Se adopta el estándar oficial de Python: **PEP 8**.
+The official Python standard is adopted: **PEP 8**.
 
-### Variables y funciones
+### Variables and functions
 
-Se utiliza **snake_case**, donde las palabras se separan con guiones bajos.
+**snake_case** is used, where words are separated by underscores.
 
-Ejemplo:
+Example:
 
 ~~~python
 total_price = 100
@@ -84,11 +84,11 @@ def calculate_total():
 
 ---
 
-### Clases
+### Classes
 
-Se utiliza **PascalCase**.
+**PascalCase** is used.
 
-Ejemplo:
+Example:
 
 ~~~python
 class OrderService:
@@ -97,11 +97,11 @@ class OrderService:
 
 ---
 
-### Archivos
+### Files
 
-Se utiliza **snake_case** para nombres de archivos.
+**snake_case** is used for file names.
 
-Ejemplo:
+Example:
 
 ~~~
 order_service.py
@@ -110,15 +110,15 @@ user_controller.py
 
 ---
 
-## Base de Datos (PostgreSQL)
+## Database (PostgreSQL)
 
-Se siguen buenas prácticas de nombramiento para bases de datos relacionales.
+Best practices for naming in relational databases are followed.
 
-### Tablas
+### Tables
 
-Se utiliza **snake_case** y nombres en plural.
+**snake_case** and plural names are used.
 
-Ejemplo:
+Example:
 
 ~~~
 users
@@ -128,11 +128,11 @@ order_items
 
 ---
 
-### Columnas
+### Columns
 
-Se utiliza **snake_case**.
+**snake_case** is used.
 
-Ejemplo:
+Example:
 
 ~~~
 user_id
@@ -142,7 +142,7 @@ total_price
 
 ---
 
-## Referencias
+## References
 
 - PEP 8 – Style Guide for Python Code: https://peps.python.org/pep-0008/  
 - React Documentation: https://react.dev/  
