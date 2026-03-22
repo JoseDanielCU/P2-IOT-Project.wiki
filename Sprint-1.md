@@ -13,6 +13,6 @@
 # 4.2 Testing and Bug Reporting
 # 4.3 Connection / HU-CP-Errors
 # 5. Software Quality
-# 5.1 Appointment Standards
+# 5.1 Naming Standards
 # 5.2 Static code analysis
 # Extras
