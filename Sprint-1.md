@@ -5,7 +5,7 @@
 # 2. Market Analysis
 ## 2.1 Market Research
 
-The global energy sector is undergoing a massive shift. In 2025, energy investments exceeded $3.3 trillion, with $2.2 trillion dedicated to clean technologies. Within this transition, the P2P energy trading market is a high-growth standout, valued at $556.2 million in 2024 and projected to reach $10.38 billion by 2034 (CAGR of 34%). This surge is driven by the mass adoption of distributed solar, smart meters, and IoT infrastructure.
+The global energy sector is undergoing a massive shift. In 2025, energy investments exceeded $3.3 trillion, with $2.2 trillion dedicated to clean technologies. Within this transition, the P2P energy trading market is a high-growth standout, valued at $556.2 million in 2024 and projected to reach $10.38 billion by 2034. This surge is driven by the mass adoption of distributed solar, smart meters, and IoT infrastructure.
 
 Regional Context:
 
