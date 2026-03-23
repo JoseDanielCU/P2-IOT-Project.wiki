@@ -1,6 +1,31 @@
 # 1. Business Description
 ## 1.1 Business Overview
+This project focuses on the development of a web-based platform for energy communities, designed to support the monitoring, management, and exchange of energy between households and small-scale producers.
+
+The platform addresses the growing need for digital tools in decentralized energy systems, where renewable energy sources such as solar power introduce variability in production and consumption. By combining real-time data visualization with forecasting capabilities, the system enables users to make informed decisions and optimize energy distribution within the community.
+
+The project is developed in an academic and research-oriented context, supported by methodologies related to design engineering, innovation, and sustainable technologies.
+
+### Background
+The development of this project is influenced by research environments focused on innovation and technological development, particularly in areas such as renewable energy, modeling, and system design.
+
+These research contexts emphasize the integration of engineering solutions with real-world needs, especially in sustainability and efficient resource management. This background supports the creation of platforms that not only provide technical functionality but also contribute to broader social and environmental goals.
+
+
 ## 1.2 Mission and Vision
+### Mission
+To develop an accessible and intelligent platform that enables energy communities to efficiently monitor, manage, and exchange energy through real-time data and predictive analytics.
+
+### Vision
+To contribute to the development of smart and sustainable energy systems by providing scalable digital solutions that support decentralized energy management and improve community-level decision-making.
+
+### Core Values
+- Teamwork
+- Product Quality
+- Respect
+- Social responsability
+- Empathy
+- Excellence
 
 # 2. Market Analysis
 ## 2.1 Market Research
