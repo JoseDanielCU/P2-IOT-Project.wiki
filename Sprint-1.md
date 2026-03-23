@@ -4,8 +4,48 @@
 
 # 2. Market Analysis
 ## 2.1 Market Research
+
+The global energy sector is undergoing a massive shift. In 2025, energy investments exceeded $3.3 trillion, with $2.2 trillion dedicated to clean technologies. Within this transition, the P2P energy trading market is a high-growth standout, valued at $556.2 million in 2024 and projected to reach $10.38 billion by 2034 (CAGR of 34%). This surge is driven by the mass adoption of distributed solar, smart meters, and IoT infrastructure.
+
+Regional Context:
+
+Latin America: Renewable investments are expected to top $20 billion in 2025, with renewables making up 68% of the region's capacity.
+
+Colombia: The regulatory climate is ideal. The 2022–2026 National Development Plan aims to create 20,000 energy communities. Furthermore, Resolution CREG 101 072 (2025) now permits collective generation and virtual user aggregation, paving the way for 1 GW of new renewable capacity.
+
 ## 2.2 Market Segmentation
+
+We categorize our target market across three dimensions:
+
+Geography: Primarily Colombia and LatAm, where 19 new projects in 2025 will add 2,550 MW of capacity. We also eye North American and European markets as mature secondary targets.
+
+Community Type:
+
+Residential: Rooftop solar owners with energy surpluses.
+
+Mixed (Prosumers): Users fluctuating between surplus and deficit.
+
+Community Managers: Entities balancing group energy loads.
+
+Tech Readiness: * High-Tech: Communities with existing smart meters and IoT.
+
+Standard: Communities using simulated or historical data for forecasting.
+
 ## 2.3 Target Customers
+
+The platform serves three primary profiles:
+
+Prosumer Households: The core users. They own solar panels and seek to lower bills through local trading. In Colombia, programs like Colombia Solar have already enabled thousands of families to eliminate electricity costs, generating billions in annual savings.
+
+Key Motive: Economic savings and energy independence.
+
+Community Administrators: Managers of residential complexes or cooperatives. With over 18,000 communities in Colombia expressing interest in renewable solutions in 2024, there is a massive demand for aggregate monitoring and anomaly detection tools.
+
+Key Motive: Optimizing community balance and reducing grid reliance.
+
+Environmentally Conscious Early Adopters: Households or small businesses without solar panels who want to purchase local green energy.
+
+Key Motive: Sustainability and accessing cheaper renewable energy.
 
 # 3. Product or Service
 ## 3.1 Product / Service Description
