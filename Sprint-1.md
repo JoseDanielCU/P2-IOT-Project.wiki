@@ -106,9 +106,144 @@ By combining **data analytics, real-time monitoring, and decentralized energy ex
 
 
 # 4. Design of Functional Test Cases
+
+Functional testing is used to verify that each feature of the system works according to the requirements defined in the user stories (HU) and system specifications.
+
+Each test case defines the conditions, inputs, execution steps, and expected results used to validate a specific functionality of the system.
+
+The functional tests are linked to the corresponding User Stories (HU) and Control Panel (CP) connections, allowing traceability between requirements, execution, and detected bugs.
+
+---
+
 ## 4.1 Test Cases
+
+Each test case follows a structured format to ensure consistency and traceability during execution.
+
+### Test Case Format
+
+| Field | Description |
+|--------|------------|
+| Test Case ID | Unique identifier (TC-XXX) |
+| Related HU | User Story associated with the test |
+| Description | Functionality being tested |
+| Preconditions | Conditions required before execution |
+| Steps | Actions to perform |
+| Expected Result | Expected system behavior |
+| Actual Result | Result obtained |
+| Status | Pass / Fail |
+| Bug ID | Bug reported if failed |
+
+---
+
+### TC-001 – User Registration
+
+| Field | Value |
+|--------|---------|
+| Test Case ID | TC-001 |
+| Related HU | HU-01 Register User |
+| Description | Verify that a user can register |
+| Preconditions | Backend running, database connected |
+| Steps | 1. Open register page 2. Enter valid data 3. Click register |
+| Expected Result | User created successfully |
+| Actual Result | Pending |
+| Status | Pending |
+| Bug ID | — |
+
+---
+
+### TC-002 – Login with valid credentials
+
+| Field | Value |
+|--------|---------|
+| Test Case ID | TC-002 |
+| Related HU | HU-02 Login |
+| Description | Verify login with correct credentials |
+| Preconditions | User exists |
+| Steps | 1. Open login page 2. Enter email/password 3. Click login |
+| Expected Result | User logged in |
+| Actual Result | Pending |
+| Status | Pending |
+| Bug ID | — |
+
+---
+
+### TC-003 – Login with invalid credentials
+
+| Field | Value |
+|--------|---------|
+| Test Case ID | TC-003 |
+| Related HU | HU-02 Login |
+| Description | Verify error with wrong password |
+| Preconditions | User exists |
+| Steps | 1. Open login 2. Enter wrong password |
+| Expected Result | Error message displayed |
+| Actual Result | Pending |
+| Status | Pending |
+| Bug ID | — |
+
+---
+
 ## 4.2 Testing and Bug Reporting
+
+All functional tests are executed manually during development.
+
+When a test fails, a bug report must be created.
+
+### Bug Report Format
+
+| Field | Description |
+|--------|------------|
+| Bug ID | Unique identifier |
+| Test Case ID | Related test |
+| HU | Related user story |
+| Description | Error description |
+| Steps to reproduce | How to generate the error |
+| Expected result | Correct behavior |
+| Actual result | Incorrect behavior |
+| Status | Open / Fixed / Closed |
+| Priority | Low / Medium / High |
+
+---
+
+### Example Bug Report
+
+| Field | Value |
+|--------|---------|
+| Bug ID | BUG-001 |
+| Test Case ID | TC-003 |
+| HU | HU-02 Login |
+| Description | System allows login with wrong password |
+| Steps | Enter wrong password and click login |
+| Expected | Error message |
+| Actual | Login successful |
+| Status | Open |
+| Priority | High |
+
+---
+
 ## 4.3 Connection / HU-CP-Errors
+
+Each test case is connected to:
+
+- HU → User Story  
+- CP → Control Panel / Component  
+- Error → Bug detected  
+
+This ensures traceability between requirements and tests.
+
+### Traceability Table
+
+| HU | CP | Test Case | Error | Description |
+|-----|-----|-----------|--------|------------|
+| HU-01 | CP-Register | TC-001 | — | Register works |
+| HU-02 | CP-Login | TC-002 | — | Login correct |
+| HU-02 | CP-Login | TC-003 | BUG-001 | Login error |
+| HU-03 | CP-IoT | TC-004 | — | Device connected |
+
+---
+
+### Traceability Flow
+
 
 # 5. Software Quality
 
