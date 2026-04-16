@@ -132,7 +132,7 @@ pie showData
 Formula recomendada:
 
 \[
-\text{Costo Operativo Mensual} = 928{,}000 + (4{,}000 \times H) + (450 \times T)
+Costo Operativo Mensual = 928,000 + (4,000 \times H) + (450 \times T)
 \]
 
 Donde:
