@@ -1,41 +1,41 @@
-# Caso de Negocio - Sprint 2
-## 4. Finanzas
+# Business Case - Sprint 2
+## 4. Finance
 
-### 4.1 Metodologia y supuestos
+### 4.1 Methodology and assumptions
 
-Este presupuesto se construyo con base en:
+This budget was built based on:
 
-- Alcance funcional implementado y en curso en el repositorio (MVP web con autenticacion, perfil, dashboard energetico, importacion/exportacion de datos, CI/CD y seguridad).
-- Backlog del proyecto (20 HU visibles en board, con 6 cerradas y 14 abiertas al corte).
-- Contexto academico: equipo de estudiantes de Ingenieria de Sistemas (7mo semestre, EAFIT), con costos optimizados y uso intensivo de herramientas free/education.
-- Referencias de mercado para infraestructura cloud y base de datos (Render, DigitalOcean, Supabase).
-- Tasa de cambio usada para conversion: **1 USD = 3,580.17 COP** (consulta del 15-abr-2026).
+- Functional scope implemented and in progress in the repository (web MVP with authentication, profile, energy dashboard, data import/export, CI/CD, and security).
+- Project backlog (20 user stories visible on the board, with 6 closed and 14 open at the cutoff date).
+- Academic context: team of Systems Engineering students (7th semester, EAFIT), with optimized costs and intensive use of free/education tools.
+- Market references for cloud infrastructure and database (Render, DigitalOcean, Supabase).
+- Exchange rate used for conversion: **1 USD = 3,580.17 COP** (query from Apr-15-2026).
 
-Horizonte de pre-operacion considerado: ciclo de construccion hasta MVP V2 y preparacion de piloto inicial.
+Pre-operation horizon considered: build cycle up to MVP V2 and preparation of the initial pilot.
 
 ---
 
-### 4.2 Presupuesto Pre-Operacion
+### 4.2 Pre-Operation Budget
 
-#### 4.2.1 Resumen global (tabla solicitada)
+#### 4.2.1 Global summary (requested table)
 
-| RUBROS | UNIDAD | COSTO UNITARIO (COP) | CANTIDAD | SUBTOTAL (COP) |
+| ITEMS | UNIT | UNIT COST (COP) | QUANTITY | SUBTOTAL (COP) |
 |---|---:|---:|---:|---:|
-| PERSONAL | paquete pre-operacion | 18,180,000 | 1 | 18,180,000 |
-| EQUIPOS | paquete pre-operacion | 2,850,000 | 1 | 2,850,000 |
-| LICENCIAS ACTIVOS DIGITALES | paquete pre-operacion | 417,000 | 1 | 417,000 |
-| TRANSPORTE | paquete pre-operacion | 360,000 | 1 | 360,000 |
-| REGISTRO DE PROPIEDAD INTELECTUAL | paquete pre-operacion | 300,000 | 1 | 300,000 |
-| PUBLICIDAD | paquete pre-operacion | 400,000 | 1 | 400,000 |
+| PERSONNEL | pre-operation package | 18,180,000 | 1 | 18,180,000 |
+| EQUIPMENT | pre-operation package | 2,850,000 | 1 | 2,850,000 |
+| LICENSES DIGITAL ASSETS | pre-operation package | 417,000 | 1 | 417,000 |
+| TRANSPORTATION | pre-operation package | 360,000 | 1 | 360,000 |
+| INTELLECTUAL PROPERTY REGISTRATION | pre-operation package | 300,000 | 1 | 300,000 |
+| ADVERTISING | pre-operation package | 400,000 | 1 | 400,000 |
 | **TOTAL** |  |  |  | **22,507,000** |
 
-> Recomendacion profesional: agregar una reserva de imprevistos del 10% (2,250,700 COP), para un total recomendado de **24,757,700 COP**.
+> Professional recommendation: add a 10% contingency reserve (2,250,700 COP), for a recommended total of **24,757,700 COP**.
 
-#### 4.2.2 Detalle por rubro
+#### 4.2.2 Detail by item
 
-**Personal (18,180,000 COP)**
+**Personnel (18,180,000 COP)**
 
-| Perfil | Tarifa de referencia (COP/h) | Horas estimadas | Subtotal (COP) |
+| Profile | Reference rate (COP/h) | Estimated hours | Subtotal (COP) |
 |---|---:|---:|---:|
 | Scrum Master / Dev | 22,000 | 180 | 3,960,000 |
 | Backend Developer | 22,000 | 180 | 3,960,000 |
@@ -44,153 +44,153 @@ Horizonte de pre-operacion considerado: ciclo de construccion hasta MVP V2 y pre
 | QA / Tester | 20,000 | 150 | 3,000,000 |
 | **Total** |  | **840** | **18,180,000** |
 
-**Equipos (2,850,000 COP)**
+**Equipment (2,850,000 COP)**
 
-| Concepto | Costo unitario (COP) | Cantidad | Subtotal (COP) |
+| Concept | Unit cost (COP) | Quantity | Subtotal (COP) |
 |---|---:|---:|---:|
-| Depreciacion de portatiles del equipo | 350,000 | 5 | 1,750,000 |
-| Kits IoT / medidores para pruebas (o equivalentes de laboratorio) | 450,000 | 2 | 900,000 |
-| Almacenamiento/backup fisico de apoyo | 200,000 | 1 | 200,000 |
+| Team laptops depreciation | 350,000 | 5 | 1,750,000 |
+| IoT kits / meters for testing (or lab equivalents) | 450,000 | 2 | 900,000 |
+| Supporting physical storage/backup | 200,000 | 1 | 200,000 |
 | **Total** |  |  | **2,850,000** |
 
-**Licencias y activos digitales (417,000 COP)**
+**Licenses and digital assets (417,000 COP)**
 
-| Concepto | Costo unitario (COP) | Cantidad | Subtotal (COP) |
+| Concept | Unit cost (COP) | Quantity | Subtotal (COP) |
 |---|---:|---:|---:|
-| Dominio anual (.com) | 57,000 | 1 | 57,000 |
-| Hosting y BD para pruebas pre-operativas | 120,000 | 2 meses | 240,000 |
-| Herramientas colaborativas/diseno (plan contingencia no estudiantil) | 120,000 | 1 | 120,000 |
+| Annual domain (.com) | 57,000 | 1 | 57,000 |
+| Hosting and DB for pre-operative testing | 120,000 | 2 months | 240,000 |
+| Collaborative/design tools (non-student contingency plan) | 120,000 | 1 | 120,000 |
 | **Total** |  |  | **417,000** |
 
-**Transporte (360,000 COP)**
+**Transportation (360,000 COP)**
 
-| Concepto | Costo unitario (COP) | Cantidad | Subtotal (COP) |
+| Concept | Unit cost (COP) | Quantity | Subtotal (COP) |
 |---|---:|---:|---:|
-| Reuniones presenciales de trabajo | 4,000 | 60 trayectos | 240,000 |
-| Visitas de levantamiento/validacion | 6,000 | 20 trayectos | 120,000 |
+| In-person work meetings | 4,000 | 60 trips | 240,000 |
+| Scoping/validation visits | 6,000 | 20 trips | 120,000 |
 | **Total** |  |  | **360,000** |
 
-**Registro de propiedad intelectual (300,000 COP)**
+**Intellectual property registration (300,000 COP)**
 
-| Concepto | Costo unitario (COP) | Cantidad | Subtotal (COP) |
+| Concept | Unit cost (COP) | Quantity | Subtotal (COP) |
 |---|---:|---:|---:|
-| Registro de software (DNDA) | 0 | 1 | 0 |
-| Soporte juridico/documental para proceso de registro | 300,000 | 1 | 300,000 |
+| Software registration (DNDA) | 0 | 1 | 0 |
+| Legal/documentary support for registration process | 300,000 | 1 | 300,000 |
 | **Total** |  |  | **300,000** |
 
-**Publicidad (400,000 COP)**
+**Advertising (400,000 COP)**
 
-| Concepto | Costo unitario (COP) | Cantidad | Subtotal (COP) |
+| Concept | Unit cost (COP) | Quantity | Subtotal (COP) |
 |---|---:|---:|---:|
-| Pauta digital de reclutamiento para piloto | 250,000 | 1 | 250,000 |
-| Material de difusion y demo academica | 150,000 | 1 | 150,000 |
+| Digital ads to recruit for pilot | 250,000 | 1 | 250,000 |
+| Outreach material and academic demo | 150,000 | 1 | 150,000 |
 | **Total** |  |  | **400,000** |
 
-#### 4.2.3 Grafica de distribucion del presupuesto
+#### 4.2.3 Budget distribution chart
 
 ```mermaid
 pie showData
-    title Distribucion del presupuesto pre-operacion (COP)
-    "Personal" : 18180000
-    "Equipos" : 2850000
-    "Licencias activos digitales" : 417000
-    "Transporte" : 360000
-    "Propiedad intelectual" : 300000
-    "Publicidad" : 400000
+    title Pre-operation budget distribution (COP)
+    "Personnel" : 18180000
+    "Equipment" : 2850000
+    "Licenses digital assets" : 417000
+    "Transportation" : 360000
+    "Intellectual property" : 300000
+    "Advertising" : 400000
 ```
 
 ---
 
-### 4.3 Presupuesto de la Operacion
+### 4.3 Operations Budget
 
-#### 4.3.1 Costos fijos mensuales
+#### 4.3.1 Monthly fixed costs
 
-| Rubro | Valor mensual (COP) |
+| Item | Monthly value (COP) |
 |---|---:|
-| Infraestructura cloud (app + BD + backups base) | 180,000 |
-| Dominio, DNS y certificados | 8,000 |
-| Observabilidad y seguridad operativa | 40,000 |
-| Mantenimiento tecnico (20 h/mes) | 440,000 |
-| Soporte funcional (8 h/mes) | 160,000 |
-| Coordinacion operativa (4 h/mes) | 100,000 |
-| **TOTAL COSTOS FIJOS MENSUALES** | **928,000** |
+| Cloud infrastructure (app + DB + base backups) | 180,000 |
+| Domain, DNS, and certificates | 8,000 |
+| Observability and operational security | 40,000 |
+| Technical maintenance (20 h/month) | 440,000 |
+| Functional support (8 h/month) | 160,000 |
+| Operational coordination (4 h/month) | 100,000 |
+| **TOTAL MONTHLY FIXED COSTS** | **928,000** |
 
-#### 4.3.2 Costos variables
+#### 4.3.2 Variable costs
 
-| Rubro | Valor por unidad o cliente |
+| Item | Value per unit or client |
 |---|---:|
-| Ingesta y almacenamiento incremental de datos | 1,200 COP por hogar activo / mes |
-| Egreso y consumo API incremental | 900 COP por hogar activo / mes |
-| Notificaciones y alertas | 700 COP por hogar activo / mes |
-| Soporte variable / onboarding incremental | 1,200 COP por hogar activo / mes |
-| Costo transaccional (cuando se habilite trading real) | 450 COP por transaccion |
+| Incremental data ingestion and storage | 1,200 COP per active household / month |
+| Incremental API egress and consumption | 900 COP per active household / month |
+| Notifications and alerts | 700 COP per active household / month |
+| Variable support / incremental onboarding | 1,200 COP per active household / month |
+| Transactional cost (when real trading is enabled) | 450 COP per transaction |
 
-**Costo variable de referencia por hogar activo:** **4,000 COP/mes**
+**Reference variable cost per active household:** **4,000 COP/month**
 
-#### 4.3.3 Modelo de costo operativo mensual
+#### 4.3.3 Monthly operating cost model
 
-Formula recomendada:
+Recommended formula:
 
 \[
-Costo Operativo Mensual = 928,000 + (4,000 \times H) + (450 \times T)
+\text{Monthly Operating Cost} = 928{,}000 + (4{,}000 \times H) + (450 \times T)
 \]
 
-Donde:
+Where:
 
-- \(H\) = hogares activos por mes.
-- \(T\) = transacciones de energia por mes (si aplica).
+- \(H\) = active households per month.
+- \(T\) = energy transactions per month (if applicable).
 
-Escenarios de ejemplo:
+Example scenarios:
 
-| Escenario | H (hogares) | T (transacciones) | Costo mensual estimado (COP) |
+| Scenario | H (households) | T (transactions) | Estimated monthly cost (COP) |
 |---|---:|---:|---:|
-| Piloto pequeno | 50 | 100 | 1,173,000 |
-| Piloto medio | 100 | 300 | 1,463,000 |
-| Piloto ampliado | 200 | 700 | 2,043,000 |
+| Small pilot | 50 | 100 | 1,173,000 |
+| Medium pilot | 100 | 300 | 1,463,000 |
+| Expanded pilot | 200 | 700 | 2,043,000 |
 
 ```mermaid
 pie showData
-    title Composicion de costos fijos mensuales (COP)
-    "Mantenimiento tecnico" : 440000
-    "Soporte funcional" : 160000
-    "Coordinacion" : 100000
-    "Cloud base" : 180000
-    "Observabilidad y seguridad" : 40000
-    "Dominio y DNS" : 8000
+    title Monthly fixed costs composition (COP)
+    "Technical maintenance" : 440000
+    "Functional support" : 160000
+    "Coordination" : 100000
+    "Base cloud" : 180000
+    "Observability and security" : 40000
+    "Domain and DNS" : 8000
 ```
 
 ---
 
-### 4.4 Comparacion de alternativas de infraestructura (referencia)
+### 4.4 Infrastructure alternatives comparison (reference)
 
-> Esta comparacion es solo para la capa de infraestructura tecnica base (sin talento humano).
+> This comparison is only for the base technical infrastructure layer (excluding human talent).
 
-| Alternativa | Composicion | USD/mes aprox. | COP/mes aprox. |
+| Alternative | Composition | USD/month approx. | COP/month approx. |
 |---|---|---:|---:|
-| A. Minima estudiantil | Render Starter ($7) + Render Postgres Basic-256MB ($6) | 13 | 46,542 |
-| B. Piloto recomendado | Render Standard ($25) + Render Postgres Basic-1GB ($19) | 44 | 157,527 |
-| C. Escalable inicial | DigitalOcean 2vCPU/4GB ($24) + Supabase Pro ($25) | 49 | 175,428 |
+| A. Minimum student setup | Render Starter ($7) + Render Postgres Basic-256MB ($6) | 13 | 46,542 |
+| B. Recommended pilot | Render Standard ($25) + Render Postgres Basic-1GB ($19) | 44 | 157,527 |
+| C. Initial scalable setup | DigitalOcean 2vCPU/4GB ($24) + Supabase Pro ($25) | 49 | 175,428 |
 
-**Recomendacion para Sprint 2 y validacion temprana:** Alternativa **B**, por equilibrio entre estabilidad, simplicidad operativa y costo.
-
----
-
-### 4.5 Notas de decision para el Caso de Negocio
-
-- La mayor carga economica de pre-operacion es **personal** (aprox. 80.8%), coherente con un producto de software desarrollado por equipo humano especializado.
-- El costo de infraestructura es bajo frente al talento humano, lo que favorece iteracion rapida en contexto universitario.
-- El backlog todavia tiene alta carga de desarrollo (HU abiertas en IA y Comunidad), por lo que se recomienda mantener la reserva de imprevistos y revisar este presupuesto al cierre de Sprint 3.
-- Este presupuesto esta calibrado para un **MVP academico profesionalizable**, no para despliegue nacional masivo.
+**Recommendation for Sprint 2 and early validation:** Alternative **B**, due to its balance between stability, operational simplicity, and cost.
 
 ---
 
-### 4.6 Fuentes de referencia usadas
+### 4.5 Decision notes for the Business Case
 
-- Repositorio del proyecto (codigo + workflows + seguridad + docker).
-- Wiki del proyecto (Sprint 0/1, arquitectura, calidad, backlog).
-- Board de backlog en GitHub Projects (Proyecto #9).
-- Precios de referencia de infraestructura:
+- The highest pre-operation economic load is **personnel** (approx. 80.8%), consistent with a software product developed by a specialized human team.
+- Infrastructure cost is low compared to human talent, which favors rapid iteration in a university context.
+- The backlog still has a high development load (open user stories in AI and Community), so it is recommended to keep the contingency reserve and review this budget at the end of Sprint 3.
+- This budget is calibrated for an **academic MVP that can be professionalized**, not for nationwide massive deployment.
+
+---
+
+### 4.6 Reference sources used
+
+- Project repository (code + workflows + security + docker).
+- Project wiki (Sprint 0/1, architecture, quality, backlog).
+- Backlog board in GitHub Projects (Project #9).
+- Infrastructure reference pricing:
   - Render pricing
   - DigitalOcean Droplets pricing
   - Supabase pricing
-- Tipo de cambio USD/COP consultado via API publica (15-abr-2026).
+- USD/COP exchange rate queried via public API (Apr-15-2026).
