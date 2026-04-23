@@ -132,7 +132,7 @@ pie showData
 Recommended formula:
 
 \[
-\text{Monthly Operating Cost} = 928{,}000 + (4{,}000 \times H) + (450 \times T)
+Monthly Operating Cost = 928,000 + (4,000 \times H) + (450 \times T)
 \]
 
 Where:
