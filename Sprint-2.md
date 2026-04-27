@@ -1,4 +1,5 @@
 # Business Case - Sprint 2
+
 ## 4. Finance
 
 ### 4.1 Methodology and assumptions
@@ -194,3 +195,13 @@ pie showData
   - DigitalOcean Droplets pricing
   - Supabase pricing
 - USD/COP exchange rate queried via public API (Apr-15-2026).
+
+# Risks
+## Inventory of risks
+## Probability and Impact Matrix
+## RACI Matrix
+## Mitigation Strategies
+
+# Usability Testing Protocol
+
+
