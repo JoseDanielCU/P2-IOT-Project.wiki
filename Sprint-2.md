@@ -204,4 +204,102 @@ pie showData
 
 # Usability Testing Protocol
 
+### Objective
+The purpose of this usability testing plan is to evaluate how effectively end users can interact with the web platform for energy communities. The tests aim to identify usability issues, validate design decisions, and ensure that users can complete key tasks efficiently and intuitively.
+
+---
+
+## Target Users
+The usability tests will be conducted with representative users of the system, including:
+- Producer households
+- Consumer households
+- Mixed users (both producer and consumer)
+
+---
+
+## Test Methodology
+- Type: Moderated usability testing (remote or in-person)
+- Stage: Prototype / early functional version
+- Execution: Planned for Sprint 3
+- Tools: Web browser, screen recording, optional video call tools
+
+---
+
+## Tasks
+
+The following tasks represent realistic user goals within the system:
+
+### Task 1: User Login
+- The user logs into the platform using their credentials.
+
+### Task 2: View Energy Dashboard
+- The user navigates to the dashboard and identifies:
+  - Current energy consumption
+  - Current energy production
+  - Net energy balance
+
+### Task 3: Identify Energy Status
+- The user determines whether their household has:
+  - Surplus energy
+  - Energy deficit
+
+### Task 4: Publish Surplus Energy
+- The user publishes available surplus energy for sale in the community.
+
+### Task 5: Purchase Energy
+- The user identifies available energy and completes a purchase transaction.
+
+### Task 6: View Forecast Data
+- The user accesses forecasting information and interprets:
+  - Predicted consumption
+  - Predicted production
+
+---
+
+### Task Validation
+- Tasks are written in clear and understandable language.
+- Tasks represent real user objectives within the platform.
+- Tasks are aligned with the core functionalities of the system.
+
+---
+
+## Hypotheses
+
+The following hypotheses are based on design assumptions:
+
+- H1: Users will be able to log in without confusion or assistance.
+- H2: Users will correctly interpret dashboard data (production, consumption, balance).
+- H3: Users will be able to identify whether they have surplus or deficit energy.
+- H4: Users will successfully publish or purchase energy without errors.
+- H5: Users will understand and correctly interpret forecasting information.
+- H6: The overall system will be perceived as intuitive and easy to use.
+
+---
+
+## Research Questions
+
+- Can users complete the main tasks without assistance?
+- Do users understand the energy-related information presented in the dashboard?
+- Are users able to navigate the platform efficiently?
+- Do users understand the concept of energy trading within the system?
+- Do users find the forecasting information useful for decision-making?
+
+---
+
+## Evaluation Criteria
+
+The usability evaluation will be based on measurable criteria:
+
+- Task completion rate (%)
+- Time on task (seconds/minutes)
+- Number of errors per task
+- Number of assistance requests
+- User satisfaction (measured through a post-test questionnaire, e.g., Likert scale)
+
+---
+
+## Notes
+- The execution of this protocol will take place in Sprint 3.
+- Results will be analyzed to identify usability issues and improve the system design.
+
 
