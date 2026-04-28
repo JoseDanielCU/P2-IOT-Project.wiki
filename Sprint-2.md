@@ -303,3 +303,143 @@ The usability evaluation will be based on measurable criteria:
 - Results will be analyzed to identify usability issues and improve the system design.
 
 
+
+# Automated Software Testing
+
+## Objective
+
+The project implements an automated testing strategy to ensure backend quality, reliability, and security. These tests complement manual testing by validating business logic, data integrity, and critical security requirements, while manual testing focuses on usability and user experience.
+
+---
+
+## Current Status
+
+- **26 automated tests implemented and passing**
+- **96% code coverage**
+- Execution time: approximately 9.5 seconds
+
+---
+
+## Test Coverage
+
+The automated test suite validates the following completed user stories:
+
+| User Story | Module | Tests |
+|-----------|--------|------:|
+| HU-WEB-01 – User Login | Authentication | 2 |
+| HU-WEB-02 – User Registration | Authentication | 4 |
+| HU-WEB-03 – Energy Dashboard | Energy Service | 11 |
+| HU-WEB-06 – User Profile Management | Authentication | 2 |
+| HU-COM-04 – Security and Data Protection | Global | 3 |
+
+---
+
+## Testing Strategy
+
+The suite combines multiple testing approaches:
+
+- **Unit Tests:** Validate isolated business logic and database operations.
+- **Integration Tests:** Verify interactions between modules and data isolation.
+- **Scenario Tests:** Cover happy paths, alternative flows, and edge cases.
+- **Property Tests:** Ensure critical invariants such as password security and data integrity.
+
+---
+
+## Example Automated Test
+
+```python
+def test_create_energy_data_with_zero_values(
+    self,
+    test_db: Session,
+    test_user: User,
+    cleanup_db
+):
+    """Test creation with zero production values."""
+    
+    # Arrange
+    energy_data = EnergyDataCreate(
+        energy_produced_kwh=0.0,
+        energy_consumed_kwh=50.0,
+    )
+
+    # Act
+    created_data = create_energy_data(
+        test_db,
+        test_user.id,
+        energy_data
+    )
+
+    # Assert
+    assert created_data.energy_produced_kwh == 0.0
+````
+
+This test verifies that the system correctly handles valid edge cases where a household produces no energy during a given period, such as cloudy days or nighttime operation.
+
+---
+
+## Key Validated Features
+
+### Authentication
+
+* User login with valid credentials
+* Rejection of unregistered users
+* New user registration
+* Duplicate email prevention
+* Secure password hashing with bcrypt
+
+### User Profile
+
+* Successful profile updates
+* Preservation of immutable fields such as user ID and password hash
+
+### Energy Dashboard
+
+* Energy record creation
+* Support for zero-value records
+* Daily production, consumption, and net balance calculations
+* Historical queries
+* 7-day and custom-range chart generation
+* Correct handling of negative energy balances
+
+### Security
+
+* Complete isolation of energy data between users
+* Protection against unauthorized data access
+
+---
+
+## Complementarity with Manual Testing
+
+Automated testing focuses on:
+
+* Business rules
+* Data consistency
+* Security controls
+* Regression prevention
+* Edge cases
+
+Manual testing focuses on:
+
+* Usability
+* Accessibility
+* Responsive design
+* End-to-end workflows
+* User satisfaction
+
+---
+
+## Tools Used
+
+* **Framework:** Pytest
+* **Database:** SQLite (in-memory)
+* **Coverage:** Pytest-Cov
+
+
+---
+
+## Conclusion
+
+The automated testing strategy provides strong confidence in the backend's reliability and security. All completed user stories are covered by multiple automated tests, ensuring safe deployments and early detection of regressions.
+
+```
+```
