@@ -515,3 +515,4 @@ Manual testing focuses on:
 
 The automated testing strategy provides strong confidence in the backend's reliability and security. All completed user stories are covered by multiple automated tests, ensuring safe deployments and early detection of regressions.
 
+Para ver más información, consulta la [[Documentación completa]].
