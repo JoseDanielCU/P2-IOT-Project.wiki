@@ -196,11 +196,85 @@ pie showData
   - Supabase pricing
 - USD/COP exchange rate queried via public API (Apr-15-2026).
 
-# Risks
-## Inventory of risks
+# 5. Risks
+
+## Risk Inventory
+
+| Code | Risk | Description |
+|------|------|-------------|
+| R1 | Hosting infrastructure failure | The server where the platform is deployed experiences unplanned outages or interruptions, affecting system availability for users. |
+| R2 | Loss or corruption of energy data | A database failure or error in the data ingestion process generates inconsistencies in household consumption and production records. |
+| R3 | Low user adoption | Members of the energy community do not familiarize themselves with the platform or find it difficult to use, reducing the real impact of the product. |
+| R4 | Sprint deliverable non-compliance | One or more team members fail to complete the user stories committed within the sprint timeframe, generating technical debt. |
+| R5 | Authentication security vulnerabilities | Flaws in the authentication system expose user accounts to unauthorized access, compromising personal data and energy transactions. |
+| R6 | Inaccuracy in forecasting models | The forecasting module generates consumption or production estimates with a high margin of error, leading to incorrect decisions in the energy market. |
+| R7 | Dependency on unvalidated simulated data | Without real smart meters, simulated data may not faithfully represent actual energy behavior, affecting the system's credibility. |
+
+---
+
 ## Probability and Impact Matrix
+
+| Code | Risk | Probability | Impact | Risk Level |
+|------|------|-------------|--------|------------|
+| R1 | Hosting infrastructure failure | Possible | Critical | **High** |
+| R2 | Loss or corruption of energy data | Unlikely | Catastrophic | **High** |
+| R3 | Low user adoption | Very Likely | Moderate | **Moderate** |
+| R4 | Sprint deliverable non-compliance | Possible | Moderate | **Moderate** |
+| R5 | Authentication security vulnerabilities | Unlikely | Critical | **Moderate** |
+| R6 | Inaccuracy in forecasting models | Possible | Moderate | **Moderate** |
+| R7 | Dependency on unvalidated simulated data | Very Likely | Marginal | **Low** |
+
+Matrix layout:
+
+|  | Negligible | Marginal | Moderate | Critical | Catastrophic |
+|---|---|---|---|---|---|
+| **Certain** | | | | | |
+| **Very Likely** | | R7 | R3 | | |
+| **Possible** | | | R4, R6 | R1 | |
+| **Unlikely** | | | | R5 | R2 |
+| **Rare** | | | | | |
+
+---
+
 ## RACI Matrix
+
+Roles: Product Owner (PO), Scrum Master (SM), Frontend Developer (FE), Backend Developer (BE), Data Engineer (DE), Tester (QA).
+
+| Risk Management Activity | PO | SM | FE | BE | DE | QA |
+|---|---|---|---|---|---|---|
+| 1. Identify risks | A | R | C | C | C | C |
+| 2. Analyze probability and impact | I | A | C | C | C | R |
+| 3. Prioritize risks | A | R | I | I | I | C |
+| 4. Define mitigation strategies | A | R | C | C | C | C |
+| 5. Monitor risks during the sprint | I | A | R | R | R | R |
+| 6. Escalate critical risks | A | R | I | I | I | I |
+| 7. Document and report risks | I | R | I | I | I | A |
+
+---
+
 ## Mitigation Strategies
+
+**R1 – Hosting infrastructure failure**
+Set up real-time monitoring alerts for server status. In the event of an outage, activate a backup environment or notify users of the estimated restoration time. It is recommended to review the hosting provider's service level agreements (SLA) before moving the platform to production.
+
+**R2 – Loss or corruption of energy data**
+Establish an automatic database backup policy with a minimum daily frequency. Implement validations in the data ingestion pipeline to detect inconsistent records before they are stored.
+
+**R3 – Low user adoption**
+Design the interface prioritizing simplicity and clarity in data visualization. Plan usability testing sessions with real users during Sprint 3 to identify friction points and make adjustments before launch.
+
+**R4 – Sprint deliverable non-compliance**
+Hold short but consistent daily standups to identify blockers early. If a user story cannot be completed, escalate it to the Scrum Master within the first two days of the sprint to reassess the scope in time.
+
+**R5 – Authentication security vulnerabilities**
+Implement authentication using secure standards (JWT tokens with expiration, mandatory HTTPS). Run static security analysis on every pull request and review dependencies using vulnerability scanning tools already documented in Sprint 1.
+
+**R6 – Inaccuracy in forecasting models**
+Validate forecasting models using clear metrics (e.g., RMSE or MAE) on available historical data. Communicate to the user within the platform the approximate margin of error of the predictions, to avoid decisions based on figures presented as exact.
+
+**R7 – Dependency on unvalidated simulated data**
+Clearly document the assumptions used for data simulation and ensure they are consistent with real energy consumption patterns in Colombia. Design the system so that the data source can be easily replaced by real smart meters in the future, without requiring structural changes to the platform.
+
 
 # Usability Testing Protocol
 
