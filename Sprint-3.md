@@ -3,7 +3,7 @@
 # Usability Testing Results
 ### Test #1 – Household User Interaction Test
 
-**Link:** *(Paste the YouTube video link here)*
+**Link:** *[(PARTICIPANT RECORDING)](https://www.youtube.com/watch?v=3i-FZSLveME)*
 
 ---
 
