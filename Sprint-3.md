@@ -164,6 +164,133 @@ Although no major usability issues were detected, future iterations could includ
 - Tooltips or contextual explanations for advanced forecasting metrics
 - Improved validation messages during registration and form interaction
 
+
+## Test #2 – Student User Interaction Test
+
+---
+
+## Participant Information
+
+| Field | Description |
+|---|---|
+| **Participant Type** | End User / Student |
+| **Participant Profile** | University student with moderate technological knowledge and no prior experience with energy management platforms |
+| **Testing Environment** | Home environment |
+| **Test Method** | Moderated usability test with screen recording |
+| **Device Used** | Personal computer |
+| **Test Duration** | Short duration (tasks completed smoothly at a steady pace) |
+
+---
+
+## Protocol Execution
+
+The usability test was carried out following the protocol established during Sprint 3. All planned tasks were executed as originally defined.
+
+The participant navigated through the main sections of the EnergyHub platform, which included:
+
+- Account registration and login
+- Personal profile configuration
+- Main dashboard exploration
+- Energy consumption and production data review
+- Energy balance tracking
+- Forecast interpretation and analytics browsing
+- Overall interface interaction
+
+The participant completed all tasks independently and confidently, without requiring any assistance during the session.
+
+The participant fit well within the target audience defined in the protocol, representing a younger household user with moderate technological familiarity but no prior background in energy management tools.
+
+A post-session interview was held to gather feedback on the following aspects:
+
+- Overall ease of navigation
+- Ability to interpret energy data and visual graphs
+- General satisfaction with the platform
+- Perceived value of the forecasting and analytics features
+
+---
+
+## Tasks Evaluation
+
+| Task | Result | Observations |
+|---|---|---|
+| User Login / Registration | Completed Successfully | The participant completed the registration and login process quickly and without any issues. |
+| View Energy Dashboard | Completed Successfully | The participant oriented themselves on the dashboard immediately and had no difficulty reading the displayed data. |
+| Identify Energy Status | Completed Successfully | The participant identified surplus and deficit indicators confidently without needing any explanation. |
+| Manage Energy Settings | Completed Successfully | The participant navigated through the settings and made adjustments without hesitation. |
+| View Forecast & Analytics | Completed Successfully | The participant engaged thoroughly with the forecasting section and showed notable interest in the prediction tools. |
+| Navigate Between Sections | Completed Successfully | The participant moved fluidly between sections throughout the entire session with no backtracking observed. |
+
+---
+
+## Collected Results
+
+### Task Completion Rate
+> **100% of tasks were completed successfully.**
+
+### Time on Task
+- All tasks were completed at a steady and confident pace following the initial instructions.
+- No pauses, backtracking, or signs of confusion were observed at any point during the session.
+
+### Errors
+> **No errors or platform-related issues were recorded during the session.** The participant moved through every task cleanly from start to finish.
+
+### Assistance Requests
+> The participant did not request help or clarification at any point during the session.
+
+### User Satisfaction
+Following the session, the participant described EnergyHub as an engaging and well-structured platform. They expressed particular appreciation for the analytical and predictive side of the application, noting that the forecasting tools felt genuinely useful for understanding future energy consumption patterns.
+
+The participant specifically highlighted the following features as most valuable:
+
+- ✔ The forecasting and energy prediction tools
+- ✔ The ability to track energy trends over time
+- ✔ The depth and clarity of the analytics section
+- ✔ The clean and modern visual design of the interface
+
+---
+
+## Hypotheses Validation
+
+| Hypothesis | Result |
+|---|---|
+| H1: Users will log in without confusion or assistance | Validated |
+| H2: Users will correctly interpret dashboard data | Validated |
+| H3: Users will identify their energy surplus or deficit | Validated |
+| H4: Users will manage energy settings without errors | Validated |
+| H5: Users will understand forecasting information | Validated |
+| H6: The system will be perceived as intuitive and easy to use | Validated |
+
+---
+
+## Conclusions
+
+The results of this usability test confirm that EnergyHub delivers an engaging and accessible experience for household users, including those with no prior background in energy management.
+
+Throughout the session, the participant was able to:
+
+- Navigate the platform confidently and without any friction
+- Correctly interpret all energy data, indicators, and visualizations
+- Complete every assigned task without errors or external assistance
+- Engage meaningfully with the forecasting and analytics features
+
+The participant's strong interest in the predictive and analytical tools suggests that these features resonate well with younger, tech-comfortable users who are looking for more than just basic energy monitoring.
+
+Given these findings, **no significant interface changes are needed at this stage.** Future development can focus on incremental enhancements rather than structural redesigns.
+
+---
+
+## Possible Future Improvements
+
+While no critical issues were identified, the following enhancements could further enrich the experience in future versions of EnergyHub:
+
+- Expanded forecasting options with longer prediction windows
+- More detailed breakdowns within the analytics section
+- Customizable dashboard views for users who want to prioritize specific metrics
+- An optional guided tour for first-time users exploring the platform
+
+---
+
+
 # User Manual
 
 # App Deployment
