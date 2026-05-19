@@ -238,7 +238,7 @@ A post-session interview was held to gather feedback on the following aspects:
 > The participant did not request help or clarification at any point during the session.
 
 ### User Satisfaction
-Following the session, the participant described EnergyHub as an engaging and well-structured platform. They expressed particular appreciation for the analytical and predictive side of the application, noting that the forecasting tools felt genuinely useful for understanding future energy consumption patterns.
+Following the session, the participant described EnergyHub as an engaging and well structured platform. They expressed particular appreciation for the analytical and predictive side of the application, noting that the forecasting tools felt genuinely useful for understanding future energy consumption patterns.
 
 The participant specifically highlighted the following features as most valuable:
 
