@@ -341,4 +341,6 @@ While no critical issues were identified, the following enhancements could furth
 
 # User Manual
 
+See the Manual [Here](https://canva.link/oam1p0ymj76oo92).
+
 # App Deployment
