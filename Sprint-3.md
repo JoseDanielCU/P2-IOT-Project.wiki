@@ -176,7 +176,7 @@ Although no major usability issues were detected, future iterations could includ
 | **Participant Type** | End User / Student |
 | **Participant Profile** | University student with moderate technological knowledge and no prior experience with energy management platforms |
 | **Testing Environment** | Home environment |
-| **Test Method** | Moderated usability test with screen recording |
+| **Test Method** | Moderated usability test |
 | **Device Used** | Personal computer |
 | **Test Duration** | Short duration (tasks completed smoothly at a steady pace) |
 
