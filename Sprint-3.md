@@ -344,3 +344,119 @@ While no critical issues were identified, the following enhancements could furth
 See the Manual [Here](https://canva.link/oam1p0ymj76oo92).
 
 # App Deployment
+
+## Deployed Application Links
+| Component | URL |
+|---|---|
+| **Frontend (EnergyHub)** | [https://energyhub-production.up.railway.app](https://energyhub-production.up.railway.app) |
+| **Backend API** | [https://p2-iot-project-production.up.railway.app](https://p2-iot-project-production.up.railway.app) |
+| **API Documentation (Swagger)** | [https://p2-iot-project-production.up.railway.app/docs](https://p2-iot-project-production.up.railway.app/docs) |
+| **GitHub Repository** | [https://github.com/JoseDanielCU/P2-IOT-Project](https://github.com/JoseDanielCU/P2-IOT-Project) |
+---
+## Deployment Platform
+EnergyHub is deployed on **Railway**, a public cloud PaaS (Platform as a Service). The application consists of two independent services:
+- **Backend**: FastAPI (Python 3.12) served with Uvicorn inside a multi-stage Docker container. Connected to a PostgreSQL database managed by Railway.
+- **Frontend**: Next.js 16 standalone build inside a multi-stage Docker container. Uses Next.js Rewrites to proxy `/api/*` requests to the backend, eliminating CORS issues.
+Both services have HTTPS certificates automatically managed by Railway, health checks configured, and run as non-root users for security.
+---
+## Deployment Architecture
+                Browser (HTTPS)
+                     │
+                     ▼
+      ┌─────────────────────────────┐
+      │   energyhub.up.railway.app  │
+      │   Next.js Frontend          │
+      │                             │
+      │   /api/*  →  proxy rewrite  │
+      │   /ws     →  WebSocket      │
+      └──────────┬──────────────────┘
+                 │  HTTPS (proxy)
+                 ▼
+      ┌─────────────────────────────┐
+      │ p2-iot-project.up.railway.app│
+      │   FastAPI Backend            │
+      │   + WebSocket (/ws/alerts)   │
+      └──────────┬──────────────────┘
+                 │
+                 ▼
+      ┌─────────────────────────────┐
+      │   PostgreSQL (Railway)      │
+      └─────────────────────────────┘
+---
+## Deployment Process (Automatic)
+The project uses **GitHub Flow** with **Railway GitHub Integration** for automatic deployments:
+Developer → Feature branch → Pull Request → GitHub Actions (quality checks) → Merge to main → Railway auto-deploy
+1. Developers create branches from `main` following the naming convention (`feature/*`, `fix/*`, `refactor/*`)
+2. When a Pull Request is opened to `main`, GitHub Actions automatically runs:
+   - **Backend Code Quality**: Ruff linting and formatting checks
+   - **Backend Security**: Bandit security analysis and pip-audit dependency audit
+   - **Frontend Security**: npm audit
+3. The PR requires at least 1 approval and all checks to pass before merging (enforced by branch protection rules)
+4. When the PR is merged to `main`, Railway detects the change and automatically deploys both services
+---
+## CI/CD Pipeline
+| Stage | Tool | Description |
+|---|---|---|
+| Code Quality | Ruff (Python), Prettier (JS) | Linting and formatting checks on every PR |
+| Security Scanning | Bandit, pip-audit, npm audit | Vulnerability detection on every PR |
+| Deployment Trigger | Railway GitHub Integration | Auto-deploys from `main` branch on push |
+| Containerization | Docker multi-stage builds | Frontend: 3 stages (deps → builder → runner) / Backend: 2 stages (builder → runtime) |
+| Runtime | Railway Cloud | Managed containers with health checks and auto-scaling |
+| Database | Railway PostgreSQL | Managed database with automatic backups |
+---
+## Infrastructure Details
+### Backend Dockerfile
+- **Base image**: `python:3.12-slim`
+- **Multi-stage**: Builder stage installs dependencies, runtime stage copies only what's needed
+- **Health check**: HTTP GET to `/api/auth` every 30 seconds
+- **Non-root user**: Runs as default user (no explicit user switch, but no root permissions required)
+### Frontend Dockerfile
+- **Base image**: `node:20-alpine`
+- **Multi-stage**: Dependencies → Builder (compiles Next.js) → Runner (standalone server)
+- **Runtime env vars**: `RUNTIME_API_BASE_URL` and `RUNTIME_WS_ALERTS_URL` are hardcoded at build time in the runner stage, eliminating the need for Railway Variables configuration
+- **Health check**: HTTP GET to `localhost:3000` every 30 seconds
+- **Non-root user**: Runs as `nextjs` user for security
+### CORS Strategy
+Instead of traditional CORS configuration, the frontend uses **Next.js Rewrites** to proxy all `/api/*` requests to the backend. This means the browser only makes requests to the frontend domain, and the proxy is handled server-side. This completely eliminates CORS errors at the browser level.
+---
+## Environment Variables
+### Backend (.env.example)
+| Variable | Description | Default |
+|---|---|---|
+| `DATABASE_URL` | PostgreSQL connection string | Required |
+| `SECRET_KEY` | JWT signing key | Required |
+| `ALGORITHM` | JWT algorithm | `HS256` |
+| `ACCESS_TOKEN_EXPIRE_MINUTES` | Token expiration | `60` |
+| `CORS_ORIGINS` | Allowed origins | `*` |
+| `OPENAI_API_KEY` | API key for AI features | Optional |
+| `MAIL_HOST` | SMTP server host | `smtp.gmail.com` |
+| `MAIL_PORT` | SMTP port | `587` |
+| `MAIL_USER` | SMTP username | Required for email |
+| `MAIL_PASS` | SMTP password | Required for email |
+| `MAIL_FROM` | Sender email | `noreply@energyhub.com` |
+| `MAIL_FROM_NAME` | Sender name | `EnergyHub` |
+| `MAIL_TLS` | Enable STARTTLS | `True` |
+| `MAIL_SSL` | Enable SSL | `False` |
+### Frontend (.env.example)
+| Variable | Description | Default |
+|---|---|---|
+| `NEXT_PUBLIC_API_BASE_URL` | Backend API URL (dev only) | `http://localhost:8000` |
+| `NEXT_PUBLIC_WS_ALERTS_URL` | WebSocket alerts URL (dev only) | `ws://localhost:8000/ws/alerts` |
+In production, `RUNTIME_API_BASE_URL` and `RUNTIME_WS_ALERTS_URL` are set directly in the Dockerfile runner stage, so no Railway Variables configuration is needed from the user.
+---
+## Local Development vs Production
+| Aspect | Development | Production (Railway) |
+|---|---|---|
+| **Orchestration** | docker-compose (or manual) | Railway managed containers |
+| **Build** | Hot-reload (dev mode) | Multi-stage Docker (optimized) |
+| **Database** | Local PostgreSQL or Docker | Railway PostgreSQL managed |
+| **Domain** | `localhost:3000` / `localhost:8000` | `*.up.railway.app` |
+| **HTTPS** | No (HTTP) | Yes (automatic SSL) |
+| **API Proxy** | Direct fetch to backend URL | Next.js Rewrites (`/api/*`) |
+| **Variables** | `.env` files | Dockerfile ENV + Railway Variables |
+---
+## Rollback and Maintenance
+- Railway provides a **one-click rollback** to any previous deployment from the dashboard
+- Each deployment is versioned and can be re-deployed at any time
+- The `main` branch protection rules ensure only tested and reviewed code reaches production
+- Database backups are managed automatically by Railway PostgreSQL
