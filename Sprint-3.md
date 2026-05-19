@@ -460,3 +460,9 @@ In production, `RUNTIME_API_BASE_URL` and `RUNTIME_WS_ALERTS_URL` are set direct
 - Each deployment is versioned and can be re-deployed at any time
 - The `main` branch protection rules ensure only tested and reviewed code reaches production
 - Database backups are managed automatically by Railway PostgreSQL
+---
+# Presentation
+This presentation consolidates all work completed during Sprint 3, including the full MVP implementation, usability testing results, business case analysis, and production deployment. Access it here: [**EnergyHub Project Presentation – Sprint 3 Final**](https://canva.link/80ion9dqopr5k6d).  
+
+
+It covers the system architecture (Next.js frontend, FastAPI backend, PostgreSQL), implemented modules (JWT auth, energy dashboards, forecasting), usability test outcomes (100% task completion, zero critical errors), financial viability analysis, and deployment links for the live application.
