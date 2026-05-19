@@ -1,44 +1,92 @@
-# Business Case (Project Viability) - Sprint 3
- 
-## Technical Viability Analysis
- 
-EnergyHub has demonstrated full technical viability across its three development sprints. The platform was built using proven, industry-standard technologies and all core modules are implemented, tested, and deployed.
- 
-| Dimension | Evidence |
-|-----------|----------|
-| Frontend | Next.js application with dynamic routing, role-based page access, and interactive data visualizations — fully functional |
-| Backend | FastAPI REST API with JWT authentication, PostgreSQL integration, and AI forecasting endpoints — deployed and operational |
-| AI Module | Forecasting model integrated into the `/api/predictions` endpoint and surfaced through the UI with predicted vs. actual comparison |
-| DevOps | Dockerized multi-service architecture with `docker-compose` for development and production environments |
-| CI/CD | GitHub Actions pipeline with automated linting, static analysis, and merge gate policies |
-| Deployment | Application successfully deployed on a public cloud and accessible via internet |
- 
-The system architecture is modular and scalable: adding new communities, users, or data sources does not require structural changes. Containerization ensures portability across cloud providers.
- 
-## Operational Viability Analysis
- 
-The platform addresses a real and growing need within the energy sector, supported by favorable market conditions and strong regulatory alignment in Colombia. Resolution CREG 101 072 (2025) formally enables collective energy generation and virtual user aggregation, providing a direct legal foundation for the platform's operation. At the same time, over 18,000 communities in Colombia expressed interest in renewable energy solutions in 2024, and the global P2P energy trading market is projected to reach $10.38 billion by 2034.
- 
-Usability testing confirmed that target users can navigate the platform without prior training, which reduces adoption friction significantly. The codebase follows established naming standards and static analysis practices, and is fully documented, reducing long-term maintenance risk. Infrastructure costs are estimated at approximately $150,000 COP per month for cloud hosting, which is viable under a community-supported or subscription-based model.
- 
-## Cost-Benefit Analysis
- 
-| | Cost | Benefit |
-|-|------|---------|
-| Development (MVP) | ~120 person-hours across 3 sprints | Fully functional platform with monitoring, forecasting, alerts, and marketplace foundation |
-| Cloud infrastructure | ~$150,000 COP/month | Publicly accessible application, scalable to multiple communities |
-| Opportunity | Time investment from 5-person team | Replicable solution applicable to 20,000+ target communities in Colombia alone |
- 
-The cost of operating the platform is low relative to the economic value it can generate for communities through energy surplus monetization and deficit reduction.
- 
-## Conclusion
- 
-EnergyHub is both technically and operationally viable as a final product. The platform successfully delivers its core value proposition: enabling energy communities to monitor production and consumption in real time, anticipate energy imbalances through AI-powered forecasting, and configure proactive alerts — all through an accessible and hardware-independent web interface.
- 
-The regulatory environment in Colombia actively supports platforms of this nature, the market opportunity is significant and growing, and the technical architecture is proven, maintainable, and scalable. The internal energy marketplace, while not fully completed in Sprint 3, is the natural next step and does not affect the viability of the current MVP.
- 
-The project concludes Sprint 3 as a functional, deployed, and documented product ready for real-world use by energy communities.
+# Business Case - Project Viability
 
+## Purpose
+
+This business case evaluates whether **EnergyHub** is viable as the final product for Sprint 3. The analysis focuses on technical, operational, financial, and risk-related evidence to determine whether the project can continue beyond the MVP stage.
+
+The conclusion is not that EnergyHub is already a fully mature commercial platform. Instead, the project is evaluated as a functional MVP and as a candidate for a controlled pilot with energy communities.
+
+## Viability Scope
+
+EnergyHub is considered viable under the current Sprint 3 scope if the project demonstrates that:
+
+- The core software components were implemented and integrated.
+- The application can be accessed through a public deployment.
+- Users can complete the main tasks without major usability issues.
+- The operating costs are manageable for a pilot stage.
+- The main risks are identified and can be mitigated.
+- The project provides enough value to justify continuing into a future validation phase.
+
+The project is not yet evaluated as a large-scale commercial energy trading platform, because that would require additional validation with real energy data, more users, regulatory review, and a sustainable revenue model.
+
+## Technical Viability
+
+EnergyHub is technically viable as an MVP because the core architecture has been implemented, tested, and deployed.
+
+| Technical Area | Evidence | Interpretation |
+|---|---|---|
+| Frontend | Next.js web application with dashboards, navigation, and data visualization | The user-facing layer supports the main workflows of the platform. |
+| Backend | FastAPI REST API with JWT authentication and PostgreSQL integration | The system has a functional backend for business logic and data management. |
+| Forecasting | Prediction endpoint integrated with the application | The MVP validates the feasibility of including predictive analytics. |
+| DevOps | Docker and docker-compose architecture | The application can be deployed and managed more consistently across environments. |
+| CI/CD | GitHub Actions, linting, static analysis, and merge controls | The project includes development practices that reduce technical risk. |
+| Deployment | Public cloud deployment | The platform is accessible for testing, demonstration, and pilot validation. |
+| Automated testing | 26 backend tests passing with 96% code coverage | The backend has evidence of reliability and regression control. |
+
+Based on this evidence, the project is technically viable at MVP level. However, the technical validation is not complete for production scale because the system still needs to be tested with real energy data, real users, and real integrations with meters or IoT devices.
+
+## Operational Viability
+
+EnergyHub is operationally viable for a controlled pilot because usability testing showed that a target user could complete the main platform tasks successfully.
+
+| Usability Evidence | Result | Interpretation |
+|---|---|---|
+| Task completion | 100% of the tasks were completed | The main workflows are understandable and usable. |
+| Assistance requests | No assistance was required | The interface can be used without constant external support. |
+| Critical errors | No critical usability errors were reported | There were no major blockers during the test. |
+| Dashboard understanding | The user understood consumption, production, and balance information | The platform communicates key energy information clearly. |
+| Forecast interpretation | The user understood the prediction graphs | The forecasting feature is understandable for a non-expert user. |
+| User perception | The interface was perceived as intuitive, direct, and visually clear | The platform has a positive initial user experience. |
+
+This supports operational viability for an initial pilot. However, the evidence is still limited because the usability test was conducted with a small sample. To validate broader adoption, the platform should be tested with more users and different roles, including producers, consumers, mixed users, and community administrators.
+
+## Financial Viability
+
+The project is financially viable for pilot-stage validation because its estimated operating costs are manageable and scale gradually according to usage.
+
+| Pre-Operation Concept | Estimated Cost |
+|---|---:|
+| Personnel | 18,180,000 COP |
+| Equipment | 2,850,000 COP |
+| Licenses and digital assets | 417,000 COP |
+| Transportation | 360,000 COP |
+| Intellectual property registration | 300,000 COP |
+| Advertising | 400,000 COP |
+| Total pre-operation budget | 22,507,000 COP |
+| Recommended contingency reserve | 2,250,700 COP |
+| Recommended total with contingency | 24,757,700 COP |
+
+The initial investment is significant, but reasonable for a software MVP because most of the cost is associated with human talent, development, testing, and deployment.
+
+| Monthly Operating Cost | Estimated Cost |
+|---|---:|
+| Fixed monthly costs | 928,000 COP/month |
+| Variable cost per active household | 4,000 COP/month |
+| Transactional cost when energy trading is enabled | 450 COP per transaction |
+
+The monthly operating cost can be estimated with the following formula:
+
+Monthly Operating Cost = 928,000 + (4,000 × H) + (450 × T)
+
+## Conclusion
+
+EnergyHub closes Sprint 3 as a functional MVP with enough evidence to be considered viable for a controlled pilot stage. The project demonstrates technical viability because its main software components were implemented, integrated, tested, and deployed in a public cloud environment. It also demonstrates operational viability because the usability test showed that a target user could complete the main tasks successfully, without critical errors or assistance requests.
+
+From a financial perspective, the project is manageable at pilot scale. The pre-operation budget and monthly operating cost model show that EnergyHub can be tested with small and medium energy communities without requiring excessive infrastructure or support costs. The cost-benefit analysis also indicates that the value generated by the platform, especially through monitoring, visualization, forecasting, and decision-making support, justifies continuing the project beyond the academic MVP stage.
+
+However, the project should not be considered fully commercially viable yet. Its current limitations include the use of simulated or limited data, the need to validate forecasting accuracy with real historical energy data, the small usability testing sample, the lack of validation with a complete energy community, and the regulatory complexity of real energy trading.
+
+Therefore, the final conclusion is that **EnergyHub is viable as a Sprint 3 MVP and as a candidate for a controlled pilot with energy communities, but its commercial scalability must be validated in future iterations**. The next stage should focus on real data integration, broader user testing, forecasting validation, regulatory analysis, and confirmation of a sustainable business model.
 # Usability Testing Results
 ### Test #1 – Household User Interaction Test
 
