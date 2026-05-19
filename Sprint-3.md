@@ -242,10 +242,10 @@ Following the session, the participant described EnergyHub as an engaging and we
 
 The participant specifically highlighted the following features as most valuable:
 
-- ✔ The forecasting and energy prediction tools
-- ✔ The ability to track energy trends over time
-- ✔ The depth and clarity of the analytics section
-- ✔ The clean and modern visual design of the interface
+- The forecasting and energy prediction tools
+- The ability to track energy trends over time
+- The depth and clarity of the analytics section
+- The clean and modern visual design of the interface
 
 ---
 
