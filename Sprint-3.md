@@ -1,4 +1,43 @@
-# Business Case - Sprint 3
+# Business Case (Project Viability) - Sprint 3
+ 
+## Technical Viability Analysis
+ 
+EnergyHub has demonstrated full technical viability across its three development sprints. The platform was built using proven, industry-standard technologies and all core modules are implemented, tested, and deployed.
+ 
+| Dimension | Evidence |
+|-----------|----------|
+| Frontend | Next.js application with dynamic routing, role-based page access, and interactive data visualizations — fully functional |
+| Backend | FastAPI REST API with JWT authentication, PostgreSQL integration, and AI forecasting endpoints — deployed and operational |
+| AI Module | Forecasting model integrated into the `/api/predictions` endpoint and surfaced through the UI with predicted vs. actual comparison |
+| DevOps | Dockerized multi-service architecture with `docker-compose` for development and production environments |
+| CI/CD | GitHub Actions pipeline with automated linting, static analysis, and merge gate policies |
+| Deployment | Application successfully deployed on a public cloud and accessible via internet |
+ 
+The system architecture is modular and scalable: adding new communities, users, or data sources does not require structural changes. Containerization ensures portability across cloud providers.
+ 
+## Operational Viability Analysis
+ 
+The platform addresses a real and growing need within the energy sector, supported by favorable market conditions and strong regulatory alignment in Colombia. Resolution CREG 101 072 (2025) formally enables collective energy generation and virtual user aggregation, providing a direct legal foundation for the platform's operation. At the same time, over 18,000 communities in Colombia expressed interest in renewable energy solutions in 2024, and the global P2P energy trading market is projected to reach $10.38 billion by 2034.
+ 
+Usability testing confirmed that target users can navigate the platform without prior training, which reduces adoption friction significantly. The codebase follows established naming standards and static analysis practices, and is fully documented, reducing long-term maintenance risk. Infrastructure costs are estimated at approximately $150,000 COP per month for cloud hosting, which is viable under a community-supported or subscription-based model.
+ 
+## Cost-Benefit Analysis
+ 
+| | Cost | Benefit |
+|-|------|---------|
+| Development (MVP) | ~120 person-hours across 3 sprints | Fully functional platform with monitoring, forecasting, alerts, and marketplace foundation |
+| Cloud infrastructure | ~$150,000 COP/month | Publicly accessible application, scalable to multiple communities |
+| Opportunity | Time investment from 5-person team | Replicable solution applicable to 20,000+ target communities in Colombia alone |
+ 
+The cost of operating the platform is low relative to the economic value it can generate for communities through energy surplus monetization and deficit reduction.
+ 
+## Conclusion
+ 
+EnergyHub is both technically and operationally viable as a final product. The platform successfully delivers its core value proposition: enabling energy communities to monitor production and consumption in real time, anticipate energy imbalances through AI-powered forecasting, and configure proactive alerts — all through an accessible and hardware-independent web interface.
+ 
+The regulatory environment in Colombia actively supports platforms of this nature, the market opportunity is significant and growing, and the technical architecture is proven, maintainable, and scalable. The internal energy marketplace, while not fully completed in Sprint 3, is the natural next step and does not affect the viability of the current MVP.
+ 
+The project concludes Sprint 3 as a functional, deployed, and documented product ready for real-world use by energy communities.
 
 # Usability Testing Results
 ### Test #1 – Household User Interaction Test
